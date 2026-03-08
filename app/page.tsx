@@ -221,18 +221,12 @@ export default function Home() {
                 <span>🐙</span>
                 GitHub
               </a>
-              <span className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl shadow-sm text-slate-700 font-medium">
-                <span>📱</span>
-                647-860-3579
-              </span>
+                
             </div>
           </div>
         </section>
 
-        {/* Simple footer */}
-        <footer className="text-center">
-          <p className="text-sm text-slate-500">Built with Next.js • Last updated: January 2025</p>
-        </footer>
+
       </div>
     </main>
   )
