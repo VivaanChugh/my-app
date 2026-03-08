@@ -49,9 +49,7 @@ export default function Home() {
                   Jan 2025 - Apr 2025
                 </span>
               </div>
-              <p className="text-slate-700 leading-relaxed">
-                Incoming Winter 2025 Data Engineering Intern at RBC. Excited to work on large-scale data pipelines and analytics to drive business insights.
-              </p>
+
               <div className="flex flex-wrap gap-2 mt-4">
                 <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">C#</span>
                 <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">SQL Server</span>
@@ -192,15 +190,13 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-slate-900 mb-10 text-center">Let's chat</h2>
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8 border border-slate-200/50">
             <p className="text-slate-700 mb-6 text-center text-lg">
-              Always down to talk about tech, projects, or opportunities. Hit me up if you want to collaborate or just
-              geek out about AI!
+              Always down to talk about tech, projects, or opportunities.
             </p>
             <div className="flex flex-wrap justify-center gap-6">
               <a
                 href="mailto:vchugh@uwaterloo.ca"
                 className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 text-slate-700 hover:text-blue-600 font-medium"
               >
-                <span>📧</span>
                 vchugh@uwaterloo.ca
               </a>
               <a
@@ -209,7 +205,6 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 text-slate-700 hover:text-blue-600 font-medium"
               >
-                <span>💼</span>
                 LinkedIn
               </a>
               <a
@@ -218,7 +213,6 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 text-slate-700 hover:text-blue-600 font-medium"
               >
-                <span>🐙</span>
                 GitHub
               </a>
                 
