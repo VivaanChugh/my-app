@@ -99,6 +99,7 @@ export default function Home() {
                 <span className="bg-purple-50 text-purple-700 px-2 py-1 rounded text-xs font-medium">FastAPI</span>
                 <span className="bg-purple-50 text-purple-700 px-2 py-1 rounded text-xs font-medium">React</span>
                 <span className="bg-purple-50 text-purple-700 px-2 py-1 rounded text-xs font-medium">MongoDB</span>
+                <span className="bg-purple-50 text-purple-700 px-2 py-1 rounded text-xs font-medium">SQL Server</span>
               </div>
             </div>
 
