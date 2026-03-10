@@ -51,9 +51,9 @@ export default function Home() {
               </div>
 
               <div className="flex flex-wrap gap-2 mt-4">
-                <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">C#</span>
-                <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">SQL Server</span>
                 <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">Python</span>
+                <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">SQL Server</span>
+                <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded text-xs font-medium">Dagster + Django</span>
               </div>
             </div>
 
