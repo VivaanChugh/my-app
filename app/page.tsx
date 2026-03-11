@@ -63,7 +63,7 @@ export default function Home() {
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 mb-1">Software Engineering Intern</h3>
-                  <p className="text-blue-600 font-semibold mb-2">State Bank of India (Canada) • Toronto</p>
+                  <p className="text-blue-600 font-semibold mb-2">State Bank of India • Toronto</p>
                 </div>
                 <span className="inline-block bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">
                   May 2025 - Aug 2025
