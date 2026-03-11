@@ -46,7 +46,7 @@ export default function Home() {
                   <p className="text-blue-600 font-semibold mb-2">Royal Bank of Canada • Toronto</p>
                 </div>
                 <span className="inline-block bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">
-                  Jan 2025 - Apr 2025
+                  Jan 2026 - Apr 2026
                 </span>
               </div>
 
