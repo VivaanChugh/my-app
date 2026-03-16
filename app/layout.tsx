@@ -7,9 +7,9 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Vivaan Chugh - Computer Engineering Student and UWaterloo",
+  title: "Vivaan Chugh - Computer Engineering Student @ UWaterloo",
   description:
-    "Portfolio of Vivaan Chugh, Computer Engineering student at UWaterloo specializing in software development.",
+    "Portfolio of Vivaan Chugh, Computer Engineering student @ UWaterloo specializing in software development.",
   
 }
 
