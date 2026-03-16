@@ -23,7 +23,7 @@ export default function Home() {
               </h2>
               <div className="space-y-4 text-slate-700 leading-relaxed">
                 <p>
-                  I'm a Computer Engineering student at the University of Waterloo with a passion for software development and emerging technologies. My experience spans full-stack development, machine learning, and robotics, with internships at leading companies like RBC,SBI Canada Bank and KnovaOne.
+                  I'm a Computer Engineering student at UWaterloo with a passion for software development and emerging technologies. My experience spans full-stack development, machine learning, and robotics, with internships at leading companies like RBC,SBI Canada Bank and KnovaOne.
                 </p>
                 <p>
                 </p>
