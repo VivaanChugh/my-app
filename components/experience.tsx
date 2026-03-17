@@ -7,7 +7,7 @@ const experiences = [
     role: "Data Engineering Intern",
     company: "RBC",
     url: "https://www.rbcroyalbank.com/",
-    description: "Incoming",
+    description: "Currently working on data engineering projects in the financial sector, focusing on building scalable data pipelines and optimizing data workflows for improved efficiency.",
   },
   {
     period: "Summer 2025",
