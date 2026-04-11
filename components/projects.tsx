@@ -3,15 +3,33 @@ import { ArrowUpRight } from "lucide-react"
 
 const projects = [
   {
-    name: "AI Fitness Tracker",
-    description: "Real-time exercise tracking using computer vision. Counts reps automatically through webcam using pose estimation.",
-    tech: ["Python", "MediaPipe", "OpenCV"],
+    name: "CashFlow Copilot",
+    description:
+      "AI-powered financial forecasting platform predicting 30-day balances using time-series models with confidence intervals and actionable insights.",
+    tech: ["Next.js", "FastAPI", "PostgreSQL", "Prophet"],
     url: "https://github.com/VivaanChugh/",
   },
   {
+    name: "Real-Time Chat App",
+    description:
+      "Discord-style chat platform with real-time messaging, channels, authentication, and responsive UI for desktop and mobile.",
+    tech: ["Next.js", "Node.js", "WebSockets", "MongoDB"],
+    url: "https://github.com/VivaanChugh/chatapp/",
+  },
+  {
     name: "Findr",
-    description: "Hackathon team matchmaking platform with AI-powered resume parsing to connect developers based on skills and experience.",
-    tech: ["React", "Node.js", "OpenAI"],
+    description:
+      "AI-powered hackathon team matchmaking platform using resume parsing, swipe-based matching, and personalized recommendations.",
+    tech: [
+      "Python",
+      "React.js",
+      "FastAPI",
+      "MongoDB",
+      "Gemini AI",
+      "Google Vision API",
+      "PyPDF2",
+      "OAuth 2.0",
+    ],
     url: "https://github.com/VivaanChugh/Findr",
   },
 ]
@@ -35,9 +53,11 @@ export function Projects() {
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
             </Link>
+
             <p className="text-sm text-muted-foreground leading-relaxed mb-3">
               {project.description}
             </p>
+
             <div className="flex flex-wrap gap-2">
               {project.tech.map((t) => (
                 <span
