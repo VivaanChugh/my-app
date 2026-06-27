@@ -8,7 +8,7 @@ const experiences = [
     role: "Software Engineering Intern",
     company: "Wealthsimple",
     url: "https://www.wealthsimple.com/",
-    logo: "https://logo.clearbit.com/wealthsimple.com",
+    logo: "/wealthsimple_logo.jpeg",
     description: "Incoming - Full Stack Product Engineering.",
   },
   {
@@ -16,7 +16,7 @@ const experiences = [
     role: "Data Engineering Intern",
     company: "Royal Bank of Canada",
     url: "https://www.rbcroyalbank.com/",
-    logo: "https://logo.clearbit.com/rbc.com",
+    logo: "/rbc_logo.jpeg",
     description: "Built modular data pipelines with Dagster and gRPC. Reduced deployment overhead by 40% and improved Django portal performance by 35%.",
   },
   {
@@ -24,7 +24,7 @@ const experiences = [
     role: "Software Engineering Intern",
     company: "State Bank of India (Canada)",
     url: "https://ca.statebank/",
-    logo: "https://logo.clearbit.com/statebank.com",
+    logo: "/sbicanadabank_logo.jpeg",
     description: "Automated HR reporting with C# and SQL Server, cutting processing time by 60%. Built secure authentication with ASP.NET Identity for 100+ users.",
   },
   {
@@ -32,7 +32,7 @@ const experiences = [
     role: "Software Engineering Intern",
     company: "KnovaOne",
     url: "https://www.knovaone.com/",
-    logo: "https://logo.clearbit.com/knovaone.com",
+    logo: "/knovaone_logo.jpeg",
     description: "Built document parsing pipelines with OCR and MongoDB. Created a full-stack PDF automation platform, accelerating workflows by 50%.",
   },
 ]
