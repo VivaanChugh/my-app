@@ -3,25 +3,32 @@ import { ArrowUpRight } from "lucide-react"
 
 const experiences = [
   {
+    period: "Fall 2026",
+    role: "Software Engineering Intern",
+    company: "Wealthsimple",
+    url: "https://www.wealthsimple.com/",
+    description: "Incoming - Full Stack Product Engineering.",
+  },
+  {
     period: "Winter 2026",
     role: "Data Engineering Intern",
-    company: "RBC",
+    company: "Royal Bank of Canada",
     url: "https://www.rbcroyalbank.com/",
-    description: "Working on data engineering projects in the financial sector, focusing on building scalable data pipelines and optimizing data workflows for better efficiency.",
+    description: "Built modular data pipelines with Dagster and gRPC. Reduced deployment overhead by 40% and improved Django portal performance by 35%.",
   },
   {
     period: "Summer 2025",
     role: "Software Engineering Intern",
-    company: "State Bank of India",
+    company: "State Bank of India (Canada)",
     url: "https://ca.statebank/",
-    description: "Built internal automation tools that reduced manual processing time by 60%. Worked on backend systems handling financial data pipelines.",
+    description: "Automated HR reporting with C# and SQL Server, cutting processing time by 60%. Built secure authentication with ASP.NET Identity for 100+ users.",
   },
   {
     period: "Summer 2025",
     role: "Software Engineering Intern",
     company: "KnovaOne",
     url: "https://www.knovaone.com/",
-    description: "Developed document parsing pipelines and a PDF automation platform for enterprise clients.",
+    description: "Built document parsing pipelines with OCR and MongoDB. Created a full-stack PDF automation platform, accelerating workflows by 50%.",
   },
 ]
 

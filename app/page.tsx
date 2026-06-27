@@ -14,7 +14,7 @@ export default function Home() {
 
         <footer className="pt-16 border-t border-border">
           <p className="text-xs text-muted-foreground">
-            Vivaan Chugh, 2026
+            © Vivaan Chugh, 2026
           </p>
         </footer>
       </div>

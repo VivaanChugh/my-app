@@ -5,31 +5,22 @@ const projects = [
   {
     name: "CashFlow Copilot",
     description:
-      "AI-powered financial forecasting platform predicting 30-day balances using time-series models with confidence intervals and actionable insights.",
+      "AI financial forecasting tool that predicts 30-day cash balances using time-series models. Full-stack dashboard with real-time analytics.",
     tech: ["Next.js", "FastAPI", "PostgreSQL", "Prophet"],
     url: "https://github.com/VivaanChugh/",
   },
   {
     name: "Real-Time Chat App",
     description:
-      "Discord-style chat platform with real-time messaging, channels, authentication, and responsive UI for desktop and mobile.",
+      "Discord-inspired chat platform with live messaging, channels, and authentication. Built for seamless real-time communication.",
     tech: ["Next.js", "Node.js", "WebSockets", "MongoDB"],
     url: "https://github.com/VivaanChugh/chatapp/",
   },
   {
     name: "Findr",
     description:
-      "AI-powered hackathon team matchmaking platform using resume parsing, swipe-based matching, and personalized recommendations.",
-    tech: [
-      "Python",
-      "React.js",
-      "FastAPI",
-      "MongoDB",
-      "Gemini AI",
-      "Google Vision API",
-      "PyPDF2",
-      "OAuth 2.0",
-    ],
+      "Hackathon team matching platform with AI-powered profile generation from resumes. Swipe-based matching with personalized recommendations.",
+    tech: ["React", "FastAPI", "MongoDB", "Gemini AI", "OAuth 2.0"],
     url: "https://github.com/VivaanChugh/Findr",
   },
 ]

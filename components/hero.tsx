@@ -26,7 +26,7 @@ export function Hero() {
           <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
         </Link>
         <Link
-          href="https://www.linkedin.com/in/vivaan-chugh/"
+          href="https://linkedin.com/in/vivaan-chugh"
           target="_blank"
           rel="noopener noreferrer"
           className="group relative inline-flex items-center gap-1 text-sm text-foreground"
@@ -36,7 +36,17 @@ export function Hero() {
           <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
         </Link>
         <Link
-          href="mailto:vivaanc190@gmail.com"
+          href="https://vivaanchugh.me"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group relative inline-flex items-center gap-1 text-sm text-foreground"
+        >
+          <span>Website</span>
+          <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
+        </Link>
+        <Link
+          href="mailto:vchugh@uwaterloo.ca"
           className="group relative inline-flex items-center gap-1 text-sm text-foreground"
         >
           <span>Email</span>
