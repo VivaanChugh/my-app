@@ -48,12 +48,12 @@ export function Experience() {
           <div key={i} className="group">
             <div className="flex items-start justify-between gap-4 mb-2">
               <div className="flex items-start gap-3">
-                <div className="relative w-10 h-10 rounded-lg overflow-hidden bg-secondary flex-shrink-0 mt-0.5">
+                <div className="relative w-10 h-10 flex-shrink-0 mt-0.5">
                   <Image
                     src={exp.logo}
                     alt={`${exp.company} logo`}
                     fill
-                    className="object-contain p-1.5"
+                    className="object-contain"
                   />
                 </div>
                 <div>
