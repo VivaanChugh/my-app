@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react"
 const experiences = [
   {
     period: "Fall 2026",
-    role: "Software Engineering Intern",
+    role: "Incoming Software Engineering Intern",
     company: "Wealthsimple",
     url: "https://www.wealthsimple.com/",
     logo: "/wealthsimple_logo.jpeg",
