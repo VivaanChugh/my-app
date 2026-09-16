@@ -9,7 +9,7 @@ const experiences = [
     company: "Wealthsimple",
     url: "https://www.wealthsimple.com/",
     logo: "/wealthsimple_logo.jpeg",
-    description: "Data Platform Engineering.",
+    description: "Data Platform Engineering",
   },
   {
     period: "Winter 2026",
