@@ -9,7 +9,7 @@ const experiences = [
     company: "Wealthsimple",
     url: "https://www.wealthsimple.com/",
     logo: "/wealthsimple_logo.jpeg",
-    description: "Data Platform Engineering - Building internal data-platform tooling and infrastructure at Wealthsimple, with a focus on Snowflake, Terraform, and Streamlit. Working on developer infrastructure, access control, and dashboards that help teams understand and operate the data platform.",
+    description: "Data Platform Engineering - Building data-platform tooling and infrastructure at Wealthsimple, with a focus on Snowflake, Terraform, and Streamlit. Working on developer infrastructure, access control, and dashboards that help teams understand and operate the data platform.",
   },
   {
     period: "Winter 2026",
