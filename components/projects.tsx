@@ -5,7 +5,7 @@ const projects = [
   {
     name: "CashFlow Copilot",
     description:
-      "AI financial forecasting tool that predicts 30-day cash balances using time-series models. Full-stack dashboard with real-time analytics.",
+      "AI financial forecasting tool that predicts 30-day cash balances using time-series models.",
     tech: ["Next.js", "FastAPI", "PostgreSQL", "Prophet"],
     url: "https://github.com/VivaanChugh/",
   },
