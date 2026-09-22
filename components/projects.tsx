@@ -12,7 +12,7 @@ const projects = [
   {
     name: "Real-Time Chat App",
     description:
-      "Discord-inspired chat platform with live messaging, channels, and authentication. Built for seamless real-time communication.",
+      "Discord-inspired chat platform with live messaging, channels, and authentication.",
     tech: ["Next.js", "Node.js", "WebSockets", "MongoDB"],
     url: "https://github.com/VivaanChugh/chatapp/",
   },
