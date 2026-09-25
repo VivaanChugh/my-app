@@ -19,7 +19,7 @@ const projects = [
   {
     name: "Findr",
     description:
-      "Hackathon team matching platform with AI-powered profile generation from resumes. Swipe-based matching with personalized recommendations.",
+      "Hackathon team match-making platform with AI-powered profile generation from resumes. Swipe-based matching with personalized recommendations.",
     tech: ["React", "FastAPI", "MongoDB", "Gemini AI", "OAuth 2.0"],
     url: "https://github.com/VivaanChugh/Findr",
   },
