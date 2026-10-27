@@ -35,33 +35,9 @@ lib/                 # Utility functions
 public/              # Static assets (images, logos, icons)
 ```
 
-## Getting Started
 
-### Prerequisites
-- Node.js 18+
-- pnpm (recommended) or npm
 
-### Installation
 
-```bash
-git clone https://github.com/VivaanChugh/my-app.git
-cd my-app
-pnpm install
-```
-
-### Development
-
-```bash
-pnpm dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-### Build
-
-```bash
-pnpm build
-pnpm start
 ```
 
 ## Customization
