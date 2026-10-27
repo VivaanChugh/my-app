@@ -38,13 +38,9 @@ public/              # Static assets (images, logos, icons)
 
 
 
-```
 
-## Customization
 
-- **Content**: Update `components/hero.tsx`, `components/experience.tsx`, and `components/projects.tsx` with your own info.
-- **Theme colors**: Tweak CSS variables in `app/globals.css` under `:root` and `.dark`.
-- **Logos/images**: Drop assets into the `public/` folder and reference them by path.
+
 
 ## Deployment
 
