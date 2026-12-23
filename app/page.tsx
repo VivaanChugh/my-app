@@ -1,28 +1,28 @@
-import { Hero } from "@/components/hero"
+import { Ask } from "@/components/ask"
 import { Experience } from "@/components/experience"
+import { Hero } from "@/components/hero"
 import { Projects } from "@/components/projects"
-import { ThemeToggle } from "@/components/theme-toggle"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <div className="max-w-xl mx-auto px-6 py-24">
-        <div className="flex justify-end mb-6">
-          <ThemeToggle />
-        </div>
+    <main className="portfolio-layout">
+      <header className="site-header">
+        <a className="site-name" href="#home">Vivaan Chugh <span>·</span> Software Engineer</a>
+        <nav aria-label="Main navigation">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#ask">Ask</a>
+        </nav>
+      </header>
+      <section id="home" className="main-content">
         <Hero />
-        <div className="border-t border-border pt-16 space-y-16">
+        <div className="work-grid">
           <Experience />
           <Projects />
         </div>
-
-        <footer className="pt-16 border-t border-border">
-          <p className="text-xs text-muted-foreground">
-            © Vivaan Chugh, 2026
-          </p>
-        </footer>
-      </div>
+        <Ask />
+        <footer><span>© 2026 Vivaan Chugh</span><span>Waterloo, ON</span><a href="mailto:vchugh@uwaterloo.ca">vchugh@uwaterloo.ca</a></footer>
+      </section>
     </main>
   )
 }
-

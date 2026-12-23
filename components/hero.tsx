@@ -1,50 +1,17 @@
-import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
-
 export function Hero() {
   return (
-    <section className="pb-20">
-      <h1 className="text-3xl font-semibold tracking-tight text-foreground mb-4">
-        Vivaan Chugh
-      </h1>
-      <p className="text-lg text-muted-foreground mb-2">
-        Computer Engineering @ University of Waterloo
+    <header className="intro">
+      <p className="intro-label">Computer Engineering · University of Waterloo</p>
+      <h1>Hey, I’m Vivaan.</h1>
+      <div className="intro-copy">
+      <p>
+        I’m a <a href="https://uwaterloo.ca/future-students/programs/computer-engineering" target="_blank" rel="noopener noreferrer">Computer Engineering</a> student at <a href="https://uwaterloo.ca/" target="_blank" rel="noopener noreferrer">UWaterloo</a> and an incoming software engineering intern at <a href="https://www.wealthsimple.com/" target="_blank" rel="noopener noreferrer">Wealthsimple</a>. I build reliable systems where data, infrastructure, and product craft meet.
       </p>
-      <p className="text-muted-foreground leading-relaxed max-w-lg mb-8">
-        I build software that scales. Interested in data systems, backend infrastructure, and making things fast.
+      <p>
+        Previously, I’ve worked in data engineering at <a href="https://www.rbcroyalbank.com/" target="_blank" rel="noopener noreferrer">RBC</a>, and built software for teams at State Bank of India and KnovaOne.
       </p>
-
-      <div className="flex items-center gap-6">
-        <Link
-          href="https://github.com/VivaanChugh"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group relative inline-flex items-center gap-1 text-sm text-foreground"
-        >
-          <span>GitHub</span>
-          <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
-        </Link>
-        <Link
-          href="https://linkedin.com/in/vivaan-chugh"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group relative inline-flex items-center gap-1 text-sm text-foreground"
-        >
-          <span>LinkedIn</span>
-          <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
-        </Link>
-
-        <Link
-          href="mailto:vchugh@uwaterloo.ca"
-          className="group relative inline-flex items-center gap-1 text-sm text-foreground"
-        >
-          <span>Email</span>
-          <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          <span className="absolute -bottom-1 left-0 h-px w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
-        </Link>
       </div>
-    </section>
+      <p className="intro-aside">I like hard systems problems, good developer tools, and making things noticeably faster.</p>
+    </header>
   )
 }
